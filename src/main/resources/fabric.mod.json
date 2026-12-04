@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "blockesp",
+  "version": "1.0.0",
+  "name": "Block ESP Mod",
+  "description": "Press O to open GUI and select blocks to highlight with ESP.",
+  "authors": ["User"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.blockesp.BlockESPClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
