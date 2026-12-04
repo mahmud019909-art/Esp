@@ -36,11 +36,3 @@ jobs:
           path: |
             build/libs/*.jar
             !build/libs/*-sources.jar
-```[cite: 15]
-
----
-
-### How to use it in your GitHub Repository:
-1. In your GitHub repository, create a folder named `.github`, and inside it, a folder named `workflows`.
-2. Save the code above into a file named `build.yml` inside `.github/workflows/`.
-3. Push your changes to GitHub, go to the **Actions** tab to watch it build automatically[cite: 16], and download your finished `.jar` from the **Artifacts** section at the bottom once it's done!
